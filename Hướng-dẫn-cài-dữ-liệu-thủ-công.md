@@ -4,6 +4,7 @@ Nếu bạn không muốn sử dụng bộ cài hoặc không dùng Windows thì
 # 2. Tải kho dữ liệu
 Bật terminal lên và nhập vào những lệnh sau:
 ```
+cd "D:\" 
 git config --global core.quotePath false
 git config --global core.longpaths true
 git config --global core.autocrlf true
