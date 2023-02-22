@@ -8,11 +8,8 @@ git config --global core.quotePath false
 git config --global core.longpaths true
 git config --global core.autocrlf true
 git config --global core.safecrlf false
-```
-
-Ở lệnh tiếp theo, thay `D:\` bằng đường dẫn bạn muốn lưu dữ liệu vào (VD: `D:\folder A\folder B\`). Lưu ý cần có dấu `\` ở sau cùng để đường dẫn hoàn chỉnh có dạng `D:\folder A\folder B\Obsidian và Git cho quản lý dự án`. Máy Mac dùng `/` thay cho `\`.
-```
-git clone https://github.com/QuaCau-TheSphere/Obsidian-va-Git-cho-quan-ly-du-an "D:\Obsidian và Git cho quản lý dự án"
+git clone https://github.com/QuaCau-TheSphere/Obsidian-va-Git-cho-quan-ly-du-an
+Rename-Item "Obsidian-va-Git-cho-quan-ly-du-an" "Obsidian và Git cho quản lý dự án"
 git config --global --add safe.directory *
 ```
 
